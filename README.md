@@ -1,6 +1,6 @@
 # Analog Click — Settings Files and Press Kit
 
-Sample settings files and press materials for **[Analog Click: Haptic Switches](https://apps.apple.com/app/id6829236610)**, an iPhone app of metal switches, rollers, reels, and dials you can feel.
+Sample settings files and press materials for **[Analog Click: Haptic Switches](https://apps.apple.com/app/id6829236610)**, an iPhone, iPad, and Mac app of metal switches, rollers, reels, and dials you can feel.
 
 [日本語は下にあります](#日本語)
 
@@ -28,7 +28,7 @@ Everything in [`press-kit/`](press-kit) may be used to write about Analog Click.
 
 - [Fact sheet](press-kit/fact-sheet.md)
 - [App icon](press-kit/app-icon-1024.png)
-- Screenshots: [English](press-kit/screenshots-en), [Japanese](press-kit/screenshots-ja)
+- Screenshots: iPhone ([English](press-kit/screenshots-en), [Japanese](press-kit/screenshots-ja)) and iPad ([English](press-kit/screenshots-ipad-en), [Japanese](press-kit/screenshots-ipad-ja))
 - Videos: [overview](press-kit/videos/analog-click-overview-en.mp4), [App Store preview](press-kit/videos/analog-click-preview-en.mp4), and vertical shorts with the app's own sound ([rotary dial](press-kit/videos/rotary-dial.mp4), [ignition and throttle](press-kit/videos/ignition-throttle.mp4), [barometer](press-kit/videos/barometer.mp4), [reel](press-kit/videos/reel-freewheel.mp4))
 
 To download everything at once, use **Code → Download ZIP** at the top of this page.
@@ -39,7 +39,7 @@ Full Version promo codes are available for reviewers. Contact: gsolyamasita@gmai
 
 ## 日本語
 
-[Analog Click](https://apps.apple.com/app/id6829236610)（金属のスイッチやダイヤルを指で動かす感触を楽しむiPhoneアプリ）の、設定ファイルのサンプルと紹介用の素材です。
+[Analog Click](https://apps.apple.com/app/id6829236610)（金属のスイッチやダイヤルを指で動かす感触を楽しむiPhone・iPad・Macアプリ）の、設定ファイルのサンプルと紹介用の素材です。
 
 ### 設定ファイル
 
